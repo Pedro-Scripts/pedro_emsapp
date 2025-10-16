@@ -1,0 +1,52 @@
+Pedro's EMS Application Script
+Description
+
+This is a FiveM server script that allows players to apply for EMS via a 3rd eye interaction (using ox_target) at a configured location. The application collects 5 questions and sends the answers to a specified Discord webhook.
+
+Features
+
+3rd eye interaction using ox_target
+
+NUI form for EMS application with 5 questions:
+
+Name
+
+Phone Number
+
+Experience
+
+Reason for Joining
+
+Why should we hire you over anyone else?
+
+Sends application data to a Discord webhook
+
+Submission cooldown to prevent spam
+
+Console startup message with script info
+
+Requirements
+
+FiveM server running latest recommended FXServer version
+
+ox_target resource installed and running
+(https://github.com/overextended/ox_target)
+
+Discord webhook URL for receiving applications
+Installation
+
+Download or this resource into your server's resources folder, e.g. resources/pedro_emsapp
+
+Configure the script settings in config.lua:
+
+Config.AppLocation = vector3(x, y, z)  -- Change to your desired 3rd eye position
+Config.DiscordWebhook = "https://discord.com/api/webhooks/your_webhook_here"
+Config.Cooldown = 120  -- Cooldown in seconds between applications
+
+
+Add the following line to your server.cfg to ensure the resource loads:
+
+ensure pedro_emsapp
+
+
+Start your server.

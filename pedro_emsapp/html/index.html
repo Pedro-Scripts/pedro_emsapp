@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>EMS Application</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="app" class="hidden">
+        <h2>EMS Application</h2>
+        <form id="emsForm">
+            <label>Name:</label><br/>
+            <input type="text" id="name" required /><br/><br/>
+
+            <label>Phone Number:</label><br/>
+            <input type="text" id="phone" required /><br/><br/>
+
+            <label>Experience:</label><br/>
+            <textarea id="experience" rows="3" required></textarea><br/><br/>
+
+            <label>Reason for Joining:</label><br/>
+            <textarea id="reason" rows="3" required></textarea><br/><br/>
+
+            <label>Why should we hire you over anyone else?</label><br/>
+            <textarea id="hire" rows="3" required></textarea><br/><br/>
+
+            <button type="submit">Submit</button>
+            <button type="button" id="closeBtn">Cancel</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
